@@ -1,20 +1,6 @@
 <template>
-  <div class="language-switcher" ref="switcherRef">
-    <button class="switcher-trigger" @click="toggleDropdown">
-      {{ currentLabel }}
-      <span class="caret">{{ open ? '▲' : '▼' }}</span>
-    </button>
-    <ul v-if="open" class="switcher-dropdown">
-      <li
-        v-for="loc in availableLocales"
-        :key="loc.key"
-        class="switcher-option"
-        :class="{ active: loc.key === locale }"
-        @click="switchLocale(loc.key)"
-      >
-        {{ loc.label }}
-      </li>
-    </ul>
+  <div class="language-switcher" v-if="false" ref="switcherRef">
+    <!-- Language switcher hidden: English-only fork -->
   </div>
 </template>
 
